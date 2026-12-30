@@ -1,0 +1,31 @@
+120 ['frozen', 'random', 'no_inheritance', 'step_only', 'first_order', 'second_order', 'third_order'] ['heirs']
+frozen           9.50 9.50 9.50 9.50 9.50 start 9.50 cpu 0.00 meas {0}
+random           9.43 9.22 9.11 8.98 8.91 start 9.50 cpu 0.77 meas {300}
+no_inheritance   9.00 8.63 8.55 8.46 8.40 start 9.50 cpu 0.57 meas {300}
+step_only        8.99 8.92 8.92 8.92 8.92 start 9.50 cpu 0.45 meas {300}
+first_order      8.99 8.84 8.71 8.73 8.67 start 9.50 cpu 0.64 meas {300}
+second_order     8.93 8.91 8.94 8.91 8.92 start 9.50 cpu 0.51 meas {300}
+third_order      9.02 8.89 8.86 8.85 8.86 start 9.50 cpu 0.49 meas {300}
+second_order against first_order: -0.251 (-0.513 to +0.011), plus = first one better p=0.06001
+second_order against no_inheritance: -0.517 (-0.737 to -0.297), plus = first one better p=0.00001
+second_order against frozen: +0.580 (+0.387 to +0.772), plus = first one better p=0.00000
+second_order against random: -0.012 (-0.277 to +0.253), plus = first one better p=0.92969
+third_order against second_order: +0.060 (-0.175 to +0.296), plus = first one better p=0.61355
+first_order against frozen: +0.831 (+0.649 to +1.013), plus = first one better p=0.00000
+first_order against no_inheritance: -0.266 (-0.488 to -0.044), plus = first one better p=0.01936
+step_only against no_inheritance: -0.518 (-0.725 to -0.310), plus = first one better p=0.00000
+second_order against no_inheritance: -0.517 (-0.737 to -0.297), plus = first one better p=0.00001
+gain generation 1 +0.563 (+0.388 to +0.738)
+gain generation 2 +0.022 (-0.076 to +0.119)
+gain generation 3 -0.025 (-0.102 to +0.052)
+gain generation 4 +0.022 (-0.013 to +0.057)
+gain generation 5 -0.003 (-0.020 to +0.014)
+rule and step together (interaction) +0.267 (-0.045 to +0.578)
+heirs keys ['nothing', 'rule', 'step', 'both']
+heir_of_rule before: nothing minus rule -0.903 (-1.198 to -0.608)
+heir_of_rule after: nothing minus rule -0.038 (-0.317 to +0.241)
+heir_of_step before: nothing minus step +0.000 (+0.000 to +0.000)
+heir_of_step after: nothing minus step +0.056 (-0.219 to +0.331)
+heir_of_both before: nothing minus both -0.903 (-1.198 to -0.608)
+heir_of_both after: nothing minus both -0.435 (-0.721 to -0.148)
+heirs, both-rule-step+nothing, after: -0.452 (-0.803 to -0.102)

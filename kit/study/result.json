@@ -1,0 +1,397 @@
+{
+ "plan_sha256": "926ce73ceaedd48eeff8eba96ec00872c0aa5f596d03ed9854e48f23afc0bc08",
+ "evidence_level": "L2, one machine, one author",
+ "kind": "packing",
+ "lines": 120,
+ "measurements_per_generation": 60,
+ "levels": {
+  "frozen": {
+   "held_out_loss": 9.496565565758932,
+   "measurements": 0,
+   "cpu_seconds": 3.2937516666343606e-05,
+   "foreign_loss": 14.799489044376683,
+   "gain_per_cpu_second": null
+  },
+  "random": {
+   "held_out_loss": 8.90516510726751,
+   "measurements": 300,
+   "cpu_seconds": 0.7685051887166668,
+   "foreign_loss": 16.42010214216894,
+   "gain_per_cpu_second": 0.7695464743432708
+  },
+  "no_inheritance": {
+   "held_out_loss": 8.400227522445773,
+   "measurements": 300,
+   "cpu_seconds": 0.5656356190000001,
+   "foreign_loss": 16.028565270899918,
+   "gain_per_cpu_second": 1.9382408152644262
+  },
+  "step_only": {
+   "held_out_loss": 8.91800077742941,
+   "measurements": 300,
+   "cpu_seconds": 0.4475485611333334,
+   "foreign_loss": 15.388881111546999,
+   "gain_per_cpu_second": 1.292741924729717
+  },
+  "first_order": {
+   "held_out_loss": 8.665931813228726,
+   "measurements": 300,
+   "cpu_seconds": 0.640265872891667,
+   "foreign_loss": 15.817757958534306,
+   "gain_per_cpu_second": 1.2973262947449786
+  },
+  "second_order": {
+   "held_out_loss": 8.917012929226889,
+   "measurements": 300,
+   "cpu_seconds": 0.5116232534666666,
+   "foreign_loss": 15.702458588984053,
+   "gain_per_cpu_second": 1.1327722745303286
+  },
+  "third_order": {
+   "held_out_loss": 8.856727731094866,
+   "measurements": 300,
+   "cpu_seconds": 0.4904137853333337,
+   "foreign_loss": 15.405157339267415,
+   "gain_per_cpu_second": 1.30468974119308
+  },
+  "heirs": {
+   "nothing": {
+    "before": 14.799489044376683,
+    "after": 14.858052125728353
+   },
+   "rule": {
+    "before": 15.702458588984053,
+    "after": 14.896069472723736
+   },
+   "step": {
+    "before": 14.799489044376683,
+    "after": 14.80230258349457
+   },
+   "both": {
+    "before": 15.702458588984053,
+    "after": 15.292782330530464
+   }
+  }
+ },
+ "tests": {
+  "second_order_vs_frozen": {
+   "n": 120,
+   "mean": 0.5795526365320419,
+   "ci95": [
+    0.38857001797147717,
+    0.768334693370449
+   ],
+   "p": 0.0001999600079984003,
+   "cohen_d": 0.5439662591083376,
+   "better_worse_same": [
+    76,
+    31,
+    13
+   ],
+   "smallest_effect_80_percent_power": 0.2723255139235633,
+   "p_holm": 0.001999600079984003,
+   "outcome": "SUPPORTED"
+  },
+  "second_order_vs_random": {
+   "n": 120,
+   "mean": -0.011847821959378153,
+   "ci95": [
+    -0.27053422319798215,
+    0.25475104923045444
+   ],
+   "p": 0.9232153569286142,
+   "cohen_d": -0.008071336612045362,
+   "better_worse_same": [
+    56,
+    63,
+    1
+   ],
+   "smallest_effect_80_percent_power": 0.37519795951684437,
+   "p_holm": 1.0,
+   "outcome": "NOT_SHOWN"
+  },
+  "second_order_vs_no_inheritance": {
+   "n": 120,
+   "mean": -0.5167854067811165,
+   "ci95": [
+    -0.7402065409323707,
+    -0.29845183817580884
+   ],
+   "p": 0.0001999600079984003,
+   "cohen_d": -0.424076102020568,
+   "better_worse_same": [
+    38,
+    80,
+    2
+   ],
+   "smallest_effect_80_percent_power": 0.3114826424382993,
+   "p_holm": 0.001999600079984003,
+   "outcome": "CONTRADICTED"
+  },
+  "second_order_vs_first_order": {
+   "n": 120,
+   "mean": -0.25108111599816413,
+   "ci95": [
+    -0.5122634897520482,
+    0.0069029880779022685
+   ],
+   "p": 0.059988002399520096,
+   "cohen_d": -0.17333825541612086,
+   "better_worse_same": [
+    50,
+    65,
+    5
+   ],
+   "smallest_effect_80_percent_power": 0.3702431544071144,
+   "p_holm": 0.3599280143971206,
+   "outcome": "NOT_SHOWN"
+  },
+  "third_order_vs_second_order": {
+   "n": 120,
+   "mean": 0.06028519813202285,
+   "ci95": [
+    -0.1710864725631604,
+    0.2895404942279939
+   ],
+   "p": 0.6102779444111178,
+   "cohen_d": 0.04622346678205064,
+   "better_worse_same": [
+    66,
+    49,
+    5
+   ],
+   "smallest_effect_80_percent_power": 0.3333616110245181,
+   "p_holm": 1.0,
+   "outcome": "NOT_SHOWN"
+  },
+  "first_order_vs_frozen": {
+   "n": 120,
+   "mean": 0.830633752530206,
+   "ci95": [
+    0.6519958905828473,
+    1.006287153365958
+   ],
+   "p": 0.0001999600079984003,
+   "cohen_d": 0.8244279366522442,
+   "better_worse_same": [
+    97,
+    18,
+    5
+   ],
+   "smallest_effect_80_percent_power": 0.25752789794531633,
+   "p_holm": 0.001999600079984003,
+   "outcome": "SUPPORTED"
+  },
+  "heir_of_rule_vs_nothing": {
+   "n": 120,
+   "mean": -0.038017346995383,
+   "ci95": [
+    -0.30914258892622565,
+    0.23779622608689188
+   ],
+   "p": 0.7848430313937212,
+   "cohen_d": -0.024662943999018326,
+   "better_worse_same": [
+    48,
+    60,
+    12
+   ],
+   "smallest_effect_80_percent_power": 0.394007327178538,
+   "p_holm": 1.0,
+   "outcome": "NOT_SHOWN"
+  },
+  "heir_of_step_vs_nothing": {
+   "n": 120,
+   "mean": 0.055749542233783214,
+   "ci95": [
+    -0.20672132684114414,
+    0.33723300147984125
+   ],
+   "p": 0.6858628274345131,
+   "cohen_d": 0.03665897876745645,
+   "better_worse_same": [
+    47,
+    63,
+    10
+   ],
+   "smallest_effect_80_percent_power": 0.38871236124733743,
+   "p_holm": 1.0,
+   "outcome": "NOT_SHOWN"
+  },
+  "heir_of_both_vs_nothing": {
+   "n": 120,
+   "mean": -0.43473020480211055,
+   "ci95": [
+    -0.71458516843004,
+    -0.15180983905780335
+   ],
+   "p": 0.002599480103979204,
+   "cohen_d": -0.2744524646127974,
+   "better_worse_same": [
+    37,
+    81,
+    2
+   ],
+   "smallest_effect_80_percent_power": 0.4048741869973055,
+   "p_holm": 0.018196360727854428,
+   "outcome": "CONTRADICTED"
+  },
+  "rule_and_step_together": {
+   "n": 120,
+   "mean": 0.2666921389854745,
+   "ci95": [
+    -0.04604672914169465,
+    0.5730201708569849
+   ],
+   "p": 0.09058188362327535,
+   "cohen_d": 0.1548691430313918,
+   "better_worse_same": [
+    64,
+    56,
+    0
+   ],
+   "smallest_effect_80_percent_power": 0.44016218380970784,
+   "p_holm": 0.45290941811637675,
+   "outcome": "NOT_SHOWN"
+  }
+ },
+ "gain_per_generation": {
+  "first_order": [
+   {
+    "mean": 0.5033857339742641,
+    "ci95": [
+     0.3139487490960608,
+     0.6865003933582314
+    ]
+   },
+   {
+    "mean": 0.15754453244441813,
+    "ci95": [
+     0.0012685596567176382,
+     0.32042090053031164
+    ]
+   },
+   {
+    "mean": 0.1296497584541061,
+    "ci95": [
+     0.00990838117196775,
+     0.2716341403162055
+    ]
+   },
+   {
+    "mean": -0.02899540827529965,
+    "ci95": [
+     -0.13165856319818,
+     0.0700425976419969
+    ]
+   },
+   {
+    "mean": 0.06904913593271737,
+    "ci95": [
+     0.00817260542661021,
+     0.1380188727335471
+    ]
+   }
+  ],
+  "second_order": [
+   {
+    "mean": 0.5631691269098308,
+    "ci95": [
+     0.38951090980910824,
+     0.738562129137072
+    ]
+   },
+   {
+    "mean": 0.02182005677071491,
+    "ci95": [
+     -0.07397793933119991,
+     0.11978260147238991
+    ]
+   },
+   {
+    "mean": -0.02453661224041662,
+    "ci95": [
+     -0.10164660973084892,
+     0.05240330321852065
+    ]
+   },
+   {
+    "mean": 0.02199567491687057,
+    "ci95": [
+     -0.009628015402471919,
+     0.056775930892778735
+    ]
+   },
+   {
+    "mean": -0.0028956098249576976,
+    "ci95": [
+     -0.01904761904761907,
+     0.013643029675638345
+    ]
+   }
+  ],
+  "third_order": [
+   {
+    "mean": 0.4776859649535568,
+    "ci95": [
+     0.31627516584610427,
+     0.6459769885434934
+    ]
+   },
+   {
+    "mean": 0.13246936923996394,
+    "ci95": [
+     0.02860397452788742,
+     0.24136257763975114
+    ]
+   },
+   {
+    "mean": 0.02787031808770941,
+    "ci95": [
+     -0.021497192421105513,
+     0.0797709235209234
+    ]
+   },
+   {
+    "mean": 0.00767888512453736,
+    "ci95": [
+     -0.0011685174728652528,
+     0.020371612083568733
+    ]
+   },
+   {
+    "mean": -0.005866702741702779,
+    "ci95": [
+     -0.01760010822510838,
+     4.4408920985006264e-17
+    ]
+   }
+  ]
+ },
+ "share_of_lines_worse_than_best_fit": {
+  "frozen": 0,
+  "random": 0.24166666666666667,
+  "no_inheritance": 0.16666666666666666,
+  "step_only": 0.20833333333333334,
+  "first_order": 0.15,
+  "second_order": 0.25833333333333336,
+  "third_order": 0.225
+ },
+ "generation_5_minus_generation_1": {
+  "mean": 0.016383509622211165,
+  "ci95": [
+   -0.1079433906736537,
+   0.140172545163964
+  ]
+ },
+ "compounding_criterion": {
+  "generations_executed": 5,
+  "steps_with_gain_shown": 1,
+  "controls_beaten": [
+   "frozen"
+  ],
+  "controls_missing": [],
+  "local_criterion_met": false,
+  "scientific_status": "FIVE_GENERATION_COMPOUNDING_NOT_ESTABLISHED"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "cain42.class_e_attestation.v1",
+  "replication_id": "REP-YYYY-MM-DD-<name>-inherited-step-size",
+  "date_utc": "",
+  "executor_name": "",
+  "executor_contact_or_pubkey": "",
+  "affiliation": "",
+  "independence_statement": "I declare I am unaffiliated with FIRME AI CORPORATION / CAIN-42 team and ran this on my own hardware/environment.",
+  "claim_tested": "inherited-step-size-2026-12-30 main verdict directions on fresh seeds",
+  "kit_commit_or_sha256": "",
+  "environment": {"os": "", "arch": "", "python": "", "hardware": ""},
+  "fresh_seeds": [],
+  "commands_run": [],
+  "original_check_passed": null,
+  "fresh_run_result_summary": {},
+  "verdict": "PASS|FAIL|INCONCLUSIVE",
+  "class_e_criteria_met": {
+    "unaffiliated": false,
+    "own_hardware": false,
+    "fresh_holdout_seeds_or_reimplementation": false,
+    "raw_logs_preserved": false,
+    "sha256_manifest": false,
+    "signed_attestation": false
+  },
+  "notes": "",
+  "signature": ""
+}

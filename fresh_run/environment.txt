@@ -1,0 +1,9 @@
+{
+ "os": "Linux",
+ "arch": "x86_64",
+ "python": "3.14.4",
+ "uname": "Linux vultr 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 ",
+ "first_seed": 900000,
+ "lines": 120,
+ "note": "clean-environment fresh-seed reproduction; not an independent replication"
+}

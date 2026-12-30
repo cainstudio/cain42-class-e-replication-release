@@ -1,0 +1,13 @@
+{'frozen': 9.46, 'random': 9.1, 'no_inheritance': 8.33, 'step_only': 8.9, 'first_order': 8.83, 'second_order': 8.83, 'third_order': 9.0} {'nothing': {'before': 14.765679523002134, 'after': 14.817954702854667}, 'rule': {'before': 15.680695325842118, 'after': 15.040902610594122}, 'step': {'before': 14.765679523002134, 'after': 14.765679523002134}, 'both': {'before': 15.680695325842118, 'after': 15.320927908553605}}
+   second_order_vs_frozen 0.631 [0.154, 1.063] p 0.142 finds 0.665 NOT_SHOWN
+   second_order_vs_random 0.264 [-0.333, 0.874] p 1.0 finds 0.871 NOT_SHOWN
+   second_order_vs_no_inheritance -0.508 [-0.887, -0.133] p 0.16 finds 0.551 NOT_SHOWN
+   second_order_vs_first_order -0.007 [-0.573, 0.536] p 1.0 finds 0.803 NOT_SHOWN
+   third_order_vs_second_order -0.167 [-0.726, 0.382] p 1.0 finds 0.802 NOT_SHOWN
+   first_order_vs_frozen 0.638 [0.147, 1.086] p 0.142 finds 0.67 NOT_SHOWN
+   heir_of_rule_vs_nothing -0.223 [-0.831, 0.471] p 1.0 finds 0.941 NOT_SHOWN
+   heir_of_step_vs_nothing 0.052 [-0.498, 0.675] p 1.0 finds 0.867 NOT_SHOWN
+   heir_of_both_vs_nothing -0.503 [-1.244, 0.286] p 1.0 finds 1.122 NOT_SHOWN
+   rule_and_step_together 0.567 [-0.204, 1.281] p 1.0 finds 1.067 NOT_SHOWN
+  steps [(0.543, [0.04, 1.02]), (-0.191, [-0.43, 0.04]), (0.117, [0.0, 0.3]), (0.098, [-0.04, 0.29]), (0.064, [-0.03, 0.18])] False
+66 s

@@ -1,0 +1,19 @@
+plan and programs are the ones named in the result 
+120 lines 
+Waste saved at the end, percentage points; plus means the first is better
+rule and step size inherited, against inheriting nothing: -0.52 (-0.74 to -0.30), CONTRADICTED 
+rule and step size inherited, against inheriting the rule only: -0.25 (-0.51 to +0.01), NOT SHOWN 
+rule and step size inherited, against random rules: -0.01 (-0.28 to +0.25), NOT SHOWN 
+rule and step size inherited, against no search: +0.58 (+0.39 to +0.77), SUPPORTED 
+adjusting the adjustment too, against not doing so: +0.06 (-0.18 to +0.30), NOT SHOWN 
+inheriting the rule only, against no search: +0.83 (+0.65 to +1.01), SUPPORTED 
+new world, start with the rule, against starting from nothing: -0.04 (-0.32 to +0.24), NOT SHOWN 
+new world, start with the step size, against starting from nothing: +0.06 (-0.22 to +0.33), NOT SHOWN 
+new world, start with both, against starting from nothing: -0.43 (-0.72 to -0.15), CONTRADICTED 
+beside the plan, starting anew each time, adjusting the step against a fixed step: -0.52 (-0.73 to -0.31)
+beside the plan, fixed step, inheriting the rule against starting anew: -0.27 (-0.49 to -0.04)
+Mean waste at the end: frozen 9.50, random 8.91, no_inheritance 8.40, step_only 8.92, first_order 8.67, second_order 8.92, third_order 8.86
+Gain per generation, rule and step size inherited: +0.563 +0.022 -0.025 +0.022 -0.003 
+Measurements per line: frozen 0, random 300, no_inheritance 300, step_only 300, first_order 300, second_order 300, third_order 300 | same in every line: True
+Processor seconds per line: random 0.77, no_inheritance 0.57, step_only 0.45, first_order 0.64, second_order 0.51, third_order 0.49
+everything agrees

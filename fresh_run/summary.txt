@@ -1,0 +1,10 @@
+study inherited-step-size-2026-12-30 (fresh seeds 900000..900119, 120 lines)
+second order vs inheriting nothing (main): -0.386 [-0.592, -0.186] CONTRADICTED
+second order vs first order (main): -0.082 [-0.311, +0.167] NOT_SHOWN
+second order vs no search: +0.697 SUPPORTED
+first order vs no search: +0.779 SUPPORTED
+third order vs second order: -0.116 NOT_SHOWN
+compounding: FIVE_GENERATION_COMPOUNDING_NOT_ESTABLISHED
+
+Fresh-seed reproduction of the frozen study on this machine. It is an internal
+release-engineering test, NOT an independent scientific replication (Class E).

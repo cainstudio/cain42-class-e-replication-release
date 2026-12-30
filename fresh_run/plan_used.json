@@ -1,0 +1,32 @@
+{
+ "experiment_id": "D156-BENCH-2",
+ "status": "fresh-seed replication (clean-environment test), internal, not published",
+ "first_seed": 900000,
+ "lines": 120,
+ "measurements_per_generation": 60,
+ "question": "At equal compute, does a search that also inherits and adjusts its own step size (second order) leave less waste after five generations than searches that do not?",
+ "primary": [
+  "second_order_vs_first_order",
+  "second_order_vs_no_inheritance"
+ ],
+ "secondary": [
+  "second_order_vs_frozen",
+  "second_order_vs_random",
+  "third_order_vs_second_order",
+  "first_order_vs_frozen",
+  "heir_of_rule_vs_nothing",
+  "heir_of_step_vs_nothing",
+  "heir_of_both_vs_nothing",
+  "rule_and_step_together"
+ ],
+ "decision": "SUPPORTED or CONTRADICTED only if the Holm-corrected p over all ten tests is below .05 and the 95% interval lies on one side of zero; otherwise NOT_SHOWN. Compounding only if every one of the five generations and all four equal-compute controls have intervals above zero.",
+ "smallest_useful_difference": "0.3 points of waste",
+ "exclusions": "none; every line counts",
+ "stopping": "exactly 120 lines, one run",
+ "expectation_before_the_run": "second order against first order: not shown. Pilot, 24 lines, seeds 0 to 23: -0.007 [-0.573, +0.536]; against no inheritance the pilot was negative: -0.508.",
+ "seen_before": "pilots on seeds 0 to 23; world, rule and budget were chosen after them",
+ "program_sha256": {
+  "compounding_benchmark.py": "7f5b2b5327c52c0e56ad535c6fb6285a9c6b42106714379195cf0995bf27dbd3",
+  "five_gen_interfaces.py": "977ef3706986b8732c0d9bcebdf55996dd2b8473ab144a88db370bd26cf1b1d7"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "inherited-step-size-2026-12-30",
+ "initiative": "Directive 156",
+ "title": "Does a search get better when each generation inherits how it searches?",
+ "category": "negative",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "At equal measurements, does a search that also inherits and adjusts its own step size leave less waste after five generations?",
+ "result": "No. It left 0.52 percentage points more waste (0.30 to 0.74) than five searches that inherit nothing; against inheriting only the rule no difference was shown, -0.25 (-0.51 to +0.01). Only the first of five generations gained. One made-up packing task, 120 lines, planned, internal.",
+ "raw_results": [
+  "result_rows.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I check.py",
+  "python3 compounding_benchmark.py run PLAN.json new.json"
+ ],
+ "claims": [
+  {
+   "claim": "main test 1",
+   "file": "check.txt",
+   "contains": "against inheriting nothing: -0.52 (-0.74 to -0.30), CONTRADICTED"
+  },
+  {
+   "claim": "main test 2",
+   "file": "check.txt",
+   "contains": "against inheriting the rule only: -0.25 (-0.51 to +0.01), NOT SHOWN"
+  },
+  {
+   "claim": "new world",
+   "file": "check.txt",
+   "contains": "start with both, against starting from nothing: -0.43 (-0.72 to -0.15), CONTRADICTED"
+  },
+  {
+   "claim": "gain per generation",
+   "file": "check.txt",
+   "contains": "+0.563 +0.022 -0.025 +0.022 -0.003"
+  },
+  {
+   "claim": "count agrees",
+   "file": "check.txt",
+   "contains": "everything agrees"
+  }
+ ],
+ "negative_findings": [
+  "Inheriting rule and step size ended worse than inheriting nothing.",
+  "No gain was shown after the first generation.",
+  "In a new world, starting with both inherited things was worse than starting from the textbook rule."
+ ],
+ "limitations": [
+  "One made-up task and one way of adjusting the steps.",
+  "Equal measurements, not equal processor time.",
+  "The world was chosen after pilots on other seeds; the plan was not public before the run.",
+  "No CAIN-42 engine took part.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "inherited-improver-settings-2026-12-30",
+  "fixed-or-replaced-improver-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "second-order-against-nothing-packing",
+   "category": "second_order",
+   "question": "Does inheriting rule and step size beat inheriting nothing, at equal measurements?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.52 (-0.74 to -0.30) percentage points of waste saved",
+   "file": "result_rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "second-order-against-first-order-packing",
+   "category": "second_order",
+   "question": "Does inheriting the step size as well beat inheriting only the rule?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.25 (-0.51 to +0.01)",
+   "file": "result_rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "third-order-against-second-order-packing",
+   "category": "second_order",
+   "question": "Does adjusting the adjustment help?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.06 (-0.18 to +0.30)",
+   "file": "result_rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "first-order-against-no-search-packing",
+   "category": "first_order",
+   "question": "Does a search over five generations beat the textbook rule?",
+   "outcome": "SUPPORTED",
+   "result": "+0.83 (+0.65 to +1.01)",
+   "file": "result_rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "inherit-both-new-world-packing",
+   "category": "transfer",
+   "question": "Does starting with inherited rule and step size help in a new world?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.43 (-0.72 to -0.15)",
+   "file": "result_rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "step-adjusting-alone-packing",
+   "category": "second_order",
+   "question": "Does adjusting the step size alone help when each generation starts anew?",
+   "outcome": "DESCRIPTIVE",
+   "result": "-0.52 (-0.73 to -0.31), not planned",
+   "file": "result_rows.jsonl",
+   "exploratory": true
+  }
+ ]
+}
